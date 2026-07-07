@@ -1,1 +1,1 @@
-task_bundle: quay.io/konflux-ci/tekton-catalog/task-sast-snyk-check:0.5@sha256:a7ea295dec280b3ac9783df7c085b6792e718097537de03be09f5a7eef5a7bee
+task_bundle: quay.io/konflux-ci/tekton-catalog/task-sast-snyk-check:0.5@sha256:2729169fbcdfeafad3e7ac408a078de968a67c42ad5a02177f937a7b689bb3c3

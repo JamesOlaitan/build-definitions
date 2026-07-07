@@ -1,1 +1,1 @@
-task_bundle: quay.io/konflux-ci/tekton-catalog/task-sast-unicode-check:0.4@sha256:c162d9d0cd1e4c64dfc340577ba8e6bf55ebd1bb859fe3157217de9b4473c640
+task_bundle: quay.io/konflux-ci/tekton-catalog/task-sast-unicode-check:0.4@sha256:b3a04e08a563117c6970157677cea16f1dd29ac0f113e7c6ac44249b1db953b0
